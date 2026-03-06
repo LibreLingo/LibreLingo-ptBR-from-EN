@@ -58,7 +58,9 @@ Mini-dictionary:
         - went: fui
         - house: casa
         - far away: longe
-        - is: está
+        - is: 
+            - está
+            - é
         - in: em
         - left: esquerda
         - should: deve
@@ -78,6 +80,8 @@ Mini-dictionary:
         - wants: quer
         - live: morar
         - city: cidade
+        - came: veio (third person)
+        - license: habilitação
 
     Brazilian Portuguese:
         - à: to the (fem.)
@@ -104,5 +108,7 @@ Mini-dictionary:
         - morar: live
         - na: in the (fem.)
         - cidade: city
+        - veio: came
+        - habilitação: license
 
 
