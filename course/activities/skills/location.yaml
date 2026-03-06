@@ -1,0 +1,114 @@
+Skill:
+  Name: Location
+  Id: 18
+
+New words: []
+
+
+Phrases: 
+    - Phrase: Eu fui à casa de Maria
+      Alternative versions:
+       - Eu fui para casa de Maria (casual) 
+       - Eu fui pra casa de Maria (casual)
+      Translation: I went to Maria's house
+
+    - Phrase: Ela veio de longe
+      Translation: "She came from {far away}"
+
+    - Phrase: Lucas está em São Paulo
+      Translation: Lucas is in São Paulo
+
+    - Phrase: Você deve ir pela esquerda
+      Translation: You should go left
+      Alternative translations:
+        - You should go to the left
+        - You must go left
+        - You must go to the left
+        - You have to go left
+        - You have to go to the left
+
+    - Phrase: A escola está entre a loja e a minha casa
+      Translation: The school is between the store and my house
+
+    - Phrase: Eu sou do Rio
+      Translation: I'm from Rio
+      Alternative Translations:
+        - I am from Rio
+
+    - Phrase: Eles viajaram com a família
+      Translation: They traveled with their family
+      Alternative translations:
+        - They traveled with the family
+       
+    - Phrase: Não dirija sem habilitação
+      Translation: Don't drive without a license
+      Alternative translations:
+        - Do not drive without a license
+        - Do not drive without license
+        - Don't drive without license 
+
+    - Phrase: Paula quer morar na cidade
+      Translation: Paula wants to live in the city
+      Alternative translations:
+        - Paula wants to live in the town       
+
+Mini-dictionary:
+    English:
+        - to: a
+        - went: fui
+        - house: casa
+        - far away: longe
+        - is: 
+            - está
+            - é
+        - in: em
+        - left: esquerda
+        - should: deve
+        - school: escola
+        - between: entre
+        - store: loja
+        - my: 
+            - meu (masc.)
+            - minha (fem.)
+        - from: de
+        - traveled: viajaram (third person plural)
+        - family: família
+        - with: com
+        - drive: dirija
+        - don't: não
+        - without: sem
+        - wants: quer
+        - live: morar
+        - city: cidade
+        - came: veio (third person)
+        - license: habilitação
+
+    Brazilian Portuguese:
+        - à: to the (fem.)
+        - fui: went
+        - casa: house
+        - longe: far away
+        - está: is
+        - em: is
+        - passar: go
+        - pela: by the (fem.)
+        - deve: should
+        - esquerda: left
+        - escola: school
+        - entre: between
+        - loja: store
+        - de: from
+        - do: from the (masc.)
+        - viajaram: traveled
+        - família: family
+        - com: with
+        - não: don't
+        - sem: without
+        - quer: wants
+        - morar: live
+        - na: in the (fem.)
+        - cidade: city
+        - veio: came
+        - habilitação: license
+
+

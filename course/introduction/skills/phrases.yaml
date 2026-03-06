@@ -2,7 +2,22 @@ Skill:
   Name: Phrases
   Id: 14
 
-New words: []
+New words: 
+    - Word: tchau
+      Translation: bye
+    
+    - Word: obrigado
+      Synonyms:
+      - obrigada (fem.)
+      Translation: thank you
+
+    - Word: desculpa
+      Synonyms:
+      - desculpe
+      - me desculpe
+      Translation: sorry
+      Also accepted:
+      - I'm sorry
 
 Phrases:
   - Phrase: Bom dia!
@@ -15,7 +30,7 @@ Phrases:
       - Bom dia, sou Cecilia.
     Translation: Good morning, I am Cecilia.
 
-  - Phrase: Meu nome  José
+  - Phrase: Meu nome é José
     Alternative versions:
       - Me chamo José
       - Meu nome é José
@@ -24,10 +39,14 @@ Phrases:
       - I am called José
       - I'm called José
 
-  - Phrase: Como vai?
+  - Phrase: Tudo bem?
+    Alternative versions:
+      - Como vai?	
     Translation: How are you?
+    Alternative translations:
+      - Are you doing okay?
 
-  - Phrase: E, aí?
+  - Phrase: E aí?
     Translation: What's up?
 
   - Phrase: Prazer em conhecê-lo
@@ -36,6 +55,8 @@ Phrases:
       - Nice meeting you
 
   - Phrase: Até logo!
+    Alternative versions:
+      - Até!
     Translation: See you later!
     Alternative translations:
       - See you soon!
@@ -52,6 +73,20 @@ Phrases:
 
   - Phrase: Boa noite, José!
     Translation: Good night, José!
+
+  - Phrase: Obrigado pelo convite!
+    Translation: Thank you for the invite!
+
+  - Phrase: De nada!
+    Translation: You're welcome!
+
+  - Phrase: Pode repetir?
+    Translation: Could you repeat that?
+    Alternative translations:
+        - Can you repeat that?
+   
+  - Phrase: Boa sorte!
+    Translation: Good luck!
 
 Mini-dictionary:
   English:
@@ -87,6 +122,10 @@ Mini-dictionary:
       - logo
     - afternoon: tarde
     - night: noite
+    - invite: convite
+    - can: pode
+    - repeat: repetir
+    - luck: sorte
 
   Brazilian Portuguese:
     - bom: good
@@ -131,5 +170,9 @@ Mini-dictionary:
       - in
       - to
     - conhecê-lo: meet you (masc.)
-    
+    - obrigada: thank you  
+    - convite: invite
+    - pode: can
+    - repetir: repeat
+    - sorte: luck
 
